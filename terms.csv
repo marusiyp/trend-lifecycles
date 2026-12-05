@@ -1,4 +1,218 @@
 term,category,first_seen_year,variants,notes
-trench coat,staples,1914,trench coats,
-little black dress,staples,1926,lbd,
-white sneakers,staples,2000,white trainers,
+ballet flats,shoes,2007,ballet flat|ballerina flats,wiki-2000s mid-2000s + wiki-2020s + www-itlist-2023 (flats trend of 2023); expect comeback (2007 peak then 2022+ return)
+mesh flats,shoes,2022,mesh flat|mesh ballet flats,www-itlist-2023: khaite crystal mesh flats; expect fad; tiktok
+chunky sneakers,shoes,2017,chunky sneaker|dad sneakers|dad shoes,purewow-2010s dad shoes + wiki-2010s late 2010s; expect fad
+kitten heels,shoes,2016,kitten heel|kitten heel shoes,roundups + google-spring26 (peak 2026); expect comeback (2016 then 2022 miu miu)
+cowboy boots,shoes,2019,cowboy boot|western boots,vogue-sg-2024 (everything cowboy) + dazed-2024 (americana) + wiki-2010s (2018 americana); expect comeback; strong seasonal + rodeo noise
+mary jane shoes,shoes,2021,mary janes|mary jane shoe|mary jane flats,wiki-2020s + www-itlist-2023; expect slow burn
+jelly sandals,shoes,2018,jelly shoes|jelly flats|jellies sandals,google-spring26 (jelly flats +360%); expect comeback (90s item)
+platform sneakers,shoes,2015,platform sneaker|platform trainers,roundups; expect slow burn
+gladiator sandals,shoes,2008,gladiator sandal,wiki-2000s late 2000s; expect fad with summer seasonality
+wedge sneakers,shoes,2012,wedge sneaker|sneaker wedges,purewow-2010s: began 2012; expect classic fad
+peep toe heels,shoes,2008,peep toe pumps|peep toe shoes,roundups late 2000s; expect fad/decline
+mule shoes,shoes,2017,mules shoes|backless loafers,wiki-2010s (2018 mules); 'mules' alone is the animal so use 'mule shoes'; expect slow burn
+square toe boots,shoes,2020,square toe boot|square toe shoes,roundups (bottega era); expect fad
+slouchy boots,shoes,2022,slouch boots|slouchy boot,roundups fall 2023; expect fad; tiktok
+combat boots,shoes,2013,combat boot,wiki-2010s early 2010s; google 20-yrs-of-fashion (how to style list); expect staple-like with fall seasonality
+platform boots,shoes,2021,lug sole boots|platform boot,wiki-2000s mid-2000s + wiki-2010s lug-sole 2015-19; expect fad
+chunky loafers,shoes,2020,chunky loafer|platform loafers,roundups; expect fad
+slingback heels,shoes,2022,slingbacks|slingback pumps,roundups (chanel/miu miu 2022); expect comeback
+adidas samba,shoes,2023,sambas|adidas sambas,lyst + google-yis-2024 (how to style); brand term but generic stand-in for terrace trainers; expect fad
+sock boots,shoes,2016,sock boot|sock sneakers,purewow-2010s: 2017; expect fad
+ballerina sneakers,shoes,2023,sneakerinas|ballet sneakers,whowhatwear 2026 shoe trends; expect too new to classify (good live-prediction case); tiktok
+thigh high boots,shoes,2016,over the knee boots|thigh high boot,purewow-2010s: 2016 thigh-high craze; expect comeback with strong fall seasonality
+espadrilles,shoes,2014,espadrille|espadrille wedges,wiki-2010s mid-2010s; strong summer seasonality; expect staple-like
+boat shoes,shoes,2010,boat shoe|deck shoes,wiki-2000s late 2000s + wiki-2010s preppy; expect comeback
+tabi shoes,shoes,2022,split toe shoes|tabi boots,roundups (margiela tabi viral 2022); expect slow burn; tiktok
+creeper shoes,shoes,2013,creepers shoes|platform creepers,wiki-2020s brothel creepers (indie pop); expect fad
+derby shoes,shoes,2025,derbies shoes|derby shoe,whowhatwear 2026 shoe trends; expect slow burn; flag horse-race noise in may
+moon boots,shoes,2022,moon boot,roundups apres-ski trend; expect comeback (80s item)
+fisherman sandals,shoes,2018,fisherman sandal,roundups; expect slow burn
+ugg ultra mini,shoes,2023,ugg mini boots|mini uggs,lyst hottest products 2023-26; brand term; expect fad
+knee high boots,shoes,2021,knee high boot|knee boots,wiki-2000s mid-2000s + wiki-2020s 2020-22; expect staple-like with fall seasonality
+barrel jeans,bottoms,2023,barrel leg jeans|barrel jean,wiki-2020s + whowhatwear fall 2026 (now dated); expect fad or slow burn
+skinny jeans,bottoms,2005,skinny jean,"wiki-2000s: introduced 2005, popular 2006; bazaar-sg 2010s (dominant mid-2000s to 2018) + google-yis-2024 (back in style?); expect long rise then decline"
+cargo pants,bottoms,2021,cargo trousers|cargos,wiki-2000s + wiki-2010s late 2010s; expect comeback
+low rise jeans,bottoms,2021,low waisted jeans|low rise jean,wiki-2000s + www-itlist-2023 (low-rise was 2022 winner); expect comeback (2000s then 2021)
+maxi skirt,bottoms,2009,maxi skirts,google 20-yrs + google-yis-2024; expect staple-like
+mom jeans,bottoms,2016,mom jean,wiki-2010s: 2016 onward via normcore; bazaar-sg 2010s (overtook skinny jeans 2019 per lyst); expect slow burn
+boyfriend jeans,bottoms,2010,boyfriend jean,google 20-yrs (how to style #1); expect rise then decline
+wide leg jeans,bottoms,2018,wide leg jean|wide-leg jeans,wiki-2010s (2018); expect slow burn
+flare jeans,bottoms,2020,flared jeans|flares jeans,hello-2025 flared trousers; lyst 2025 (+2368% after super bowl); expect comeback
+bootcut jeans,bottoms,2021,boot cut jeans|bootleg jeans,wiki-2000s; expect comeback
+straight leg jeans,bottoms,2019,straight jeans|straight leg jean,wiki-2010s late 2010s; lyst 2025 (+143%); expect slow burn
+baggy jeans,bottoms,2021,baggy jean|loose jeans,wiki-2020s; expect slow burn
+jeggings,bottoms,2009,jegging,wiki-2000s late 2000s; expect classic fad
+harem pants,bottoms,2009,harem trousers,wiki-2000s: uk 2005-2009; expect fad
+paperbag waist pants,bottoms,2017,paper bag pants|paperbag trousers,roundups; flag low volume; expect fad
+culottes,bottoms,2014,culotte pants,wiki-2010s mid-2010s; expect fad
+palazzo pants,bottoms,2014,palazzo trousers,wiki-2010s 70s revival 2018; expect fad with summer seasonality
+biker shorts,bottoms,2018,cycling shorts|bike shorts,purewow-2010s: summer 2018-19; flag sports noise; expect fad
+flare leggings,bottoms,2020,flared leggings|yoga pants flare,fashionista google-yis-2022 (how to style); expect fad; tiktok
+capri pants,bottoms,2023,capris|capri trousers,www-itlist-2023: vintage revival of the year; wiki-2020s slim capris 2021-24; google-spring26 (top spring pants search); expect comeback (2000s then 2024)
+balloon jeans,bottoms,2020,balloon pants|balloon leg jeans,roundups 2025; expect too new; tiktok
+parachute pants,bottoms,2023,parachute trousers,roundups; expect fad (also 80s)
+slip skirt,bottoms,2020,satin slip skirt|satin skirt,roundups 90s revival; expect slow burn
+tennis skirt,bottoms,2020,pleated tennis skirt,wiki-2020s (indie kids); flag sports noise; expect fad; tiktok
+micro mini skirt,bottoms,2022,micro skirt|micro mini,wiki-2020s low-rise miniskirts 2021-24; expect fad
+denim maxi skirt,bottoms,2023,long denim skirt|maxi denim skirt,roundups; expect slow burn
+bubble skirt,bottoms,2024,puffball skirt|bubble hem skirt,dazed-2024 trend report; wiki-2000s bubble hems late 2000s; expect fad; tiktok
+joggers,bottoms,2014,jogger pants,wiki-2010s mid-2010s; fashionista google-yis-2022 (how to style); expect slow burn then plateau
+bermuda shorts,bottoms,2023,long shorts,roundups; expect comeback with summer seasonality
+stirrup pants,bottoms,2024,stirrup leggings,google-yis-2024 (back in style); flag low volume; expect fad
+leather pants,bottoms,2015,leather trousers|faux leather pants,www-2010s (2012 model-off-duty); fashionista google-yis-2022 (how to style #1); expect slow burn with fall seasonality
+lace midi skirt,bottoms,2026,lace skirt,google-spring26 (10-yr high); expect too new
+millennial pink,colours,2016,millenial pink|tumblr pink,wiki-2010s; bazaar-sg 2010s (summer 2016); expect fad
+cherry red,colours,2021,cherry red outfit|cherry red bag,hyphen 2024 year-end (dark cherry red) ss24-fw24; expect fad or slow burn; tiktok
+butter yellow,colours,2024,butter yellow dress|pale yellow,dazed-2025 + hello-2025; google-yis-2025 beauty; expect fad; tiktok
+sage green,colours,2020,sage green color|sage green outfit,wiki-2020s (allotment chic); flag heavy interiors/wedding noise; expect slow burn
+mocha mousse,colours,2025,mocha mousse color|mocha mousse pantone,pantone 2025 + google-yis-2025 beauty; flag dessert recipe noise; expect fad
+peach fuzz color,colours,2024,peach fuzz pantone,pantone 2024; flag bare 'peach fuzz' means facial hair; expect fad
+very peri,colours,2022,very peri color|periwinkle,pantone 2022; expect fad
+viva magenta,colours,2023,viva magenta color,pantone 2023; expect fad
+living coral,colours,2019,living coral color,pantone 2019; expect fad
+rose quartz color,colours,2016,rose quartz pink,pantone 2016; flag crystal noise in bare term; expect fad
+marsala color,colours,2015,marsala pantone,pantone 2015; flag bare 'marsala' is wine/chicken dish; expect fad
+radiant orchid,colours,2014,radiant orchid color,pantone 2014; flag low volume; expect fad
+tangerine tango,colours,2012,tangerine tango color,pantone 2012; flag low volume; expect fad
+cloud dancer,colours,2026,cloud dancer pantone|cloud dancer white,pantone 2026; flag paint noise; expect too new
+emerald green,colours,2013,emerald green dress,"pantone 2013 (emerald); flag gem noise, prefer dress variant if curve is noisy; expect staple-like"
+brat green,colours,2024,brat green color,dazed-2024 + vogue-sg-2024; google-yis-2024 (brat girl trend); expect fad; tiktok
+digital lavender,colours,2023,digital lavender color,wgsn colour of the year 2023 via roundups; flag low volume; expect fad
+pistachio green,colours,2025,pistachio color|pistachio green dress,roundups 2025; flag food noise; expect too new
+powder blue,colours,2025,baby blue outfit|powder blue dress,roundups ss25; expect staple-like with spring seasonality
+mint green,colours,2013,mint green dress,wiki-2020s (2020-22); expect comeback
+dusty rose,colours,2017,dusty pink|dusty rose dress,roundups; flag wedding noise; expect slow burn
+burnt orange,colours,2019,burnt orange dress,wiki-2010s (2018 rust); flag fall-wedding noise; expect slow burn
+color blocking,colours,2011,colour blocking|color block,hello-2025; expect classic fad
+jewel tones,colours,2021,jewel tone outfit,roundups; flag wedding noise; expect staple-like with winter seasonality
+chocolate brown,colours,2024,chocolate brown outfit|brown is the new black,roundups 2024; flag hair-colour noise; expect slow burn
+cobalt blue,colours,2012,cobalt blue dress,wiki-2010s (2018); expect staple-like
+hot pink,colours,2022,hot pink outfit|hot pink dress,wiki-2010s (2019 barbie pink) + hello-2025 (valentino pink); expect comeback
+neon green,colours,2019,neon green outfit|slime green,wiki-2020s (2020-22); expect fad
+burgundy,colours,2012,burgundy dress|oxblood,"roundups; control-like colour, flag generic; expect staple"
+camel color,colours,2010,camel outfit|camel colour,wiki-2010s mid-2010s; control-like colour; expect staple with fall seasonality
+leopard print,prints,2006,leopard print dress|leopard print skirt,wiki-2010s early 2010s + fall26-runway reframed leopard; expect staple or comeback
+polka dot dress,prints,2023,polka dot|polka dot blouse,wiki-2020s: polka dots 2023-25; hello-2025; google-spring26 (polka dot record high 2026); expect comeback
+crochet top,prints,2020,crochet tops|crochet shirt,www-itlist-2023 + hello-2025; flag diy-pattern noise; expect slow burn with summer seasonality
+sheer dress,prints,2023,naked dress|sheer maxi dress,purewow-2010s (naked dress) + hello-2025 naked dressing; expect fad
+zebra print,prints,2006,zebra print dress,wiki-2010s early 2010s + wiki-2020s (2023); expect comeback
+snake print,prints,2018,snakeskin print|snake print boots,roundups 2018; expect fad
+cow print,prints,2021,cow print outfit,wiki-2020s early 2020s; flag kids/costume noise; expect fad; tiktok
+tie dye,prints,2020,tie-dye|tie dye shirt,wiki-2010s mid-2010s + 2020 lockdown; flag diy noise; expect fad with summer seasonality
+checkered print,prints,2020,checkerboard print|checkered pants,roundups; expect fad
+gingham dress,prints,2018,gingham|gingham top,wiki-2020s: gingham 2021-24; expect comeback; expect slow burn with summer seasonality
+houndstooth,prints,2015,houndstooth coat|houndstooth pattern,wiki-2020s early 2020s; expect staple-like
+paisley print,prints,2017,bandana print|paisley dress,wiki-2010s (2018); expect staple-like
+camo print,prints,2017,camouflage print|camo pants,roundups; flag hunting/military noise; expect comeback
+faux fur coat,prints,2016,faux fur jacket,wiki-2020s + hello-2025 + fall26-runway statement coats; expect staple-like with winter seasonality
+teddy coat,prints,2018,teddy bear coat|teddy jacket,roundups (max mara teddy 2018); expect fad
+velvet dress,prints,2016,velvet dresses|velvet blazer,wiki-2010s (2018); expect staple-like with holiday seasonality
+satin slip dress,prints,2019,slip dress|silk slip dress,purewow-2010s + hello-2025 (nightie trend); expect slow burn
+corduroy jacket,prints,2018,cord jacket|corduroy,wiki-2010s corduroy (preppy/indie); expect staple-like with fall seasonality
+sequin dress,prints,2008,sequin top|sequins dress,wiki-2000s + wiki-2020s (2023-25); expect staple with december spikes
+faux leather leggings,prints,2019,leather leggings,roundups (spanx); expect slow burn
+mesh top,prints,2021,mesh shirt|sheer mesh top,wiki-2010s (2019 clubwear); expect fad
+fishnet tights,prints,2017,fishnets,wiki-2020s; flag costume noise; expect staple-like
+lace top,prints,2026,lace tops|lace trim top,google-spring26 (peak 2026) + lyst q3-26 (lace trim); expect comeback
+fringe jacket,prints,2016,fringe suede jacket,wiki-2010s (2018) + wiki-2020s (2023-24); expect fad
+tweed jacket,prints,2021,boucle jacket|tweed blazer,roundups; expect staple-like
+linen pants,prints,2022,linen trousers|linen outfit,google-yis-2024 (nancy meyers linen); expect slow burn with summer seasonality
+shearling jacket,prints,2018,sherpa jacket|aviator jacket,wiki-2020s (2020-24); expect staple-like with winter seasonality
+argyle sweater,prints,2021,argyle vest|argyle,wiki-2020s early 2020s; expect comeback
+pinstripe pants,prints,2024,pinstripe trousers|pinstripe suit,wiki-2020s (2023-25); expect fad
+scarf top,prints,2025,silk scarf top|scarf print top,google-spring26 (silk scarf top 10-yr high); expect too new
+puff sleeve dress,prints,2019,puff sleeves|puff sleeve top,roundups (cottagecore era); expect fad
+quiet luxury,aesthetics,2023,quiet luxury aesthetic|stealth wealth,www-itlist-2023: trend of the year; expect fad
+cottagecore,aesthetics,2020,cottage core|cottagecore aesthetic,wiki-2020s comfortcore 2020-22; expect fad; tiktok
+coquette aesthetic,aesthetics,2022,coquette style|coquette outfit,fashionista google-yis-2022; flag bare 'coquette' is a dictionary word; expect fad or slow burn; tiktok
+mob wife aesthetic,aesthetics,2022,mob wife style|mob wife outfit,dazed-2024 + hello-2025; google-yis-2024; expect very sharp fad; tiktok
+clean girl aesthetic,aesthetics,2022,clean girl look|clean girl,fashionista google-yis-2022; flag part beauty; expect fad; tiktok
+old money aesthetic,aesthetics,2022,old money style|old money outfits,fashionista google-yis-2022; expect slow burn
+dark academia,aesthetics,2020,dark academia aesthetic|dark academia outfits,wiki-2020s early-mid 2020s; expect slow burn; tiktok
+y2k fashion,aesthetics,2020,y2k aesthetic|y2k outfits,wiki-2010s late 2010s + wiki-2020s early 2020s; expect slow burn
+barbiecore,aesthetics,2022,barbie core|barbiecore outfit,wiki-2020s 2022-23; expect sharp fad
+normcore,aesthetics,2014,norm core,fit-2010s + purewow-2010s; expect classic fad
+athleisure,aesthetics,2014,athleisure wear,"fit-2010s: runway aw14, mainstream 2016; expect slow burn then plateau"
+boho chic,aesthetics,2005,boho style|bohemian style,wiki-2000s (into 2008) + vogue-sg-2024 + hello-2025 boho revival; expect comeback; summer seasonality
+e girl aesthetic,aesthetics,2019,egirl|e-girl outfits,google-yis-2019 style terms; expect fad; tiktok
+vsco girl,aesthetics,2019,vsco girl aesthetic,wiki-2010s 2018-2020; expect very sharp fad
+indie sleaze,aesthetics,2022,indie sleaze aesthetic,refinery29-2023 + wiki-2010s (original early 2010s); expect fad; tiktok
+soft grunge,aesthetics,2013,soft grunge aesthetic,wiki-2010s peaked mid-decade; expect fad
+pastel goth,aesthetics,2013,pastel goth aesthetic,roundups tumblr era; expect fad
+hipster fashion,aesthetics,2010,hipster style|hipster outfits,purewow-2010s: peaked 2011; google 20-yrs (top styles list); expect rise and decline
+scandi style,aesthetics,2015,scandinavian style fashion|scandi fashion,bazaar-sg 2010s; flag interiors noise; expect slow burn
+capsule wardrobe,aesthetics,2014,capsule closet,roundups; expect slow burn
+gorpcore,aesthetics,2017,gorp core|gorpcore outfit,wiki-2020s late 2010s-early 2020s; expect slow burn
+balletcore,aesthetics,2020,ballet core|balletcore aesthetic,wiki-2020s mid-2020s + vogue-sg-2024; expect fad; tiktok
+tomato girl summer,aesthetics,2023,tomato girl aesthetic,fashionunited 2023 (runway to retail: tomato girl summer) 2023; expect very sharp fad; tiktok
+eclectic grandpa,aesthetics,2023,eclectic grandpa aesthetic,roundups 2023; flag low volume; expect fad; tiktok
+downtown girl aesthetic,aesthetics,2023,downtown girl|downtown girl outfit,google-yis-2023 aesthetics; expect fad; tiktok
+office siren,aesthetics,2024,office siren aesthetic|office siren outfit,vogue-sg-2024 + hello-2025; expect fad; tiktok
+brat summer,aesthetics,2024,brat aesthetic|brat girl summer,google-yis-2024 (brat girl trend); flag music noise (charli xcx album); expect very sharp fad
+dopamine dressing,aesthetics,2022,dopamine dress,wiki-2020s: spring 2023 peak; expect fad
+blokecore,aesthetics,2022,bloke core|blokecore outfit,inkl year-in-fashion 2022 (blokecore); expect fad; tiktok
+coastal grandmother,aesthetics,2022,coastal grandmother aesthetic|coastal grandma,refinery29-2023 (2022 was about coastal grandma) + wiki-2020s; expect fad; tiktok
+fairycore,aesthetics,2020,fairy core|fairycore aesthetic,roundups; expect fad
+coastal cowgirl,aesthetics,2023,coastal cowgirl aesthetic,roundups 2023; expect fad; tiktok
+scene fashion,aesthetics,2008,scene kid fashion|scene style,wiki-2010s 2010-14; flag low volume; expect fad then small 2020s revival
+festival fashion,aesthetics,2015,festival outfits|coachella outfits,wiki-2010s early 2010s; bazaar-sg 2010s (peak 2015); strong april seasonality; expect rise then decline
+trench coat,staples,2004,trench coats|trenchcoat,control group; candidate anchor; seasonal spring+fall
+white sneakers,staples,2011,white trainers|white sneaker,fit-2010s: stan smith 2011; control group (bazaar-sg 2010s: stan smith 2011 rise); expect slow burn then steady
+little black dress,staples,2004,lbd|black dress,"control group; flag 'black dress' too generic as variant, check curve"
+blazer,staples,2004,blazers|womens blazer,"control group; flag 'blazer' also a chevy car, prefer 'womens blazer' if noisy"
+ankle boots,staples,2004,ankle boot|booties,control group; candidate anchor; fall seasonality
+maxi dress,staples,2006,maxi dresses,control group; candidate anchor; strong summer seasonality
+denim jacket,staples,2004,jean jacket|jean jackets,control group (google 20-yrs how to style); candidate anchor
+leather jacket,staples,2004,leather jackets,control group
+white button down shirt,staples,2004,white button up shirt|white shirt women,control group (google-yis-2022 how to style)
+cashmere sweater,staples,2004,cashmere jumper,control group; holiday spikes
+peacoat,staples,2004,pea coat,control group; winter seasonality
+camel coat,staples,2004,camel wool coat,control group; winter seasonality
+chelsea boots,staples,2004,chelsea boot,control group (google 20-yrs how to style); flag may show slow rise 2012-16
+loafers,staples,2004,loafer|penny loafers,wiki-2010s late 2010s; control group (google-yis-2022 how to style); flag might be comeback 2019+
+black jeans,staples,2004,black jean,control group (google 20-yrs how to style)
+wrap dress,staples,2004,wrap dresses,control group (dvf classic)
+pencil skirt,staples,2004,pencil skirts,control group
+turtleneck sweater,staples,2004,turtleneck|roll neck,control group; winter seasonality
+breton stripe shirt,staples,2004,breton top|striped shirt,control group; flag low volume for 'breton'
+white t shirt,staples,2004,white tee|white t-shirt,control group
+puffer jacket,staples,2004,puffer coat|down jacket,control group; winter seasonality
+chinos,staples,2004,chino pants|khakis,control group
+oxford shoes,staples,2004,oxfords shoes,control group
+black pumps,staples,2004,black heels|court shoes,control group
+riding boots,staples,2004,equestrian boots,control group; fall seasonality; flag equestrian noise
+denim shorts,staples,2004,jean shorts|cutoffs,control group; summer seasonality
+a line skirt,staples,2004,a-line skirt,control group
+shirt dress,staples,2004,shirtdress,control group
+midi dress,staples,2004,midi dresses,control group; flag may rise 2014+ (slow burn not staple)
+polo shirt,staples,2004,polo shirts,control group; flag lyst q4-25 quarter-zip spike in menswear
+cardigan sweater,staples,2004,cardigan,control group; flag taylor swift 'cardigan' song spike 2020
+parka,staples,2004,parka jacket|parka coat,control group; winter seasonality
+sweater dress,staples,2004,knit dress,control group; winter seasonality
+aviator sunglasses,staples,2004,aviators sunglasses,control group; accessory
+tote bag,staples,2004,tote bags,"control group; flag non-fashion noise (canvas totes, merch)"
+bomber jacket,staples,2004,bomber jackets,www-2010s: 2016 bomber year; wiki-2010s 2015-19; control group; flag had a 2016 fad spike on top of baseline
+crocs shoes,shoes,2006,crocs clogs|crocs,wiki-2000s (summer 2006) + wiki-2020s (2020-22); bare 'crocs' also means the animal; expect comeback
+ugg boots,shoes,2004,uggs|ugg boot,wiki-2000s mid-2000s + wiki-2020s (2023); brand term; strong winter seasonality; expect comeback
+heelys,shoes,2006,heelys shoes|wheelie shoes,"wiki-2000s mid-2000s; brand term, kids market; expect classic fad"
+clear heels,shoes,2016,perspex heels|clear shoes,wiki-2010s (2016 perspex heels) + purewow-2010s; expect fad
+doc martens,shoes,2004,dr martens|doc martens boots,google 20-yrs + fashionista google-yis-2022 (how to style) + wiki-2020s; brand term; expect comeback
+peplum top,bottoms,2012,peplum|peplum dress|peplum jacket,purewow-2010s (2012) + fall26-runway peplum jackets; silhouette; expect comeback (good live case)
+skater skirt,bottoms,2013,skater dress,wiki-2010s early 2010s; silhouette; expect fad
+cold shoulder top,bottoms,2016,cold shoulder dress|off the shoulder top,purewow-2010s (2016); silhouette; expect classic fad
+prairie dress,bottoms,2018,prairie dresses,wiki-2010s (2015-19) + wiki-2020s cottagecore; silhouette; expect fad
+corset top,bottoms,2020,corset tops|bustier top,"wiki-2020s (bridgerton 2021, winter 2025); silhouette; expect slow burn; tiktok"
+micro shorts,bottoms,2025,hot pants,dazed-2025; flag low volume; expect too new
+high low skirt,bottoms,2012,high low dress|mullet skirt,purewow-2010s (2012-13); silhouette; expect fad
+colored jeans,bottoms,2011,coloured jeans|colored skinny jeans,purewow-2010s colourful skinny jeans; flag generic; expect fad
+mustard yellow,colours,2018,mustard yellow dress|mustard color,"wiki-2010s (2018 mustard, rust, forest green); flag food noise; expect fad"
+royal purple,colours,2026,purple outfit|royal purple dress,fall26-runway (purple and bold colour); expect too new
+chevron print,prints,2012,chevron pattern|chevron dress,wiki-2010s early 2010s; flag diy/interiors noise; expect fad
+galaxy print,prints,2011,galaxy leggings|space print,wiki-2010s (2011-13); expect classic fad
+aztec print,prints,2012,tribal print|aztec pattern,wiki-2010s festival blanket-stripe era; flag cultural-appropriation debate shrank the term; expect fad
+regencycore,aesthetics,2021,regency core|bridgerton fashion,refinery29-2023 + wiki-2020s (bridgerton); expect fad; tiktok
+mermaidcore,aesthetics,2023,mermaid core|mermaidcore aesthetic,refinery29-2023 aesthetics for 2023; expect fad; tiktok
+goblincore,aesthetics,2020,goblin core|goblincore aesthetic,wiki-2020s comfortcore subtrend; expect fad; tiktok
+medievalcore,aesthetics,2025,medieval core|castlecore,dazed-2025 + wiki-2020s (winter 2025 neo-medieval); flag low volume; expect too new
+tenniscore,aesthetics,2024,tennis core|tenniscore outfit,vogue-sg-2024 (challengers film); expect fad

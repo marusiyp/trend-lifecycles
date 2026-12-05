@@ -1,0 +1,17 @@
+name: trends
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - jupyter
+  - numpy
+  - matplotlib
+  - tslearn
+  - scikit-learn
+  - statsmodels
+  - streamlit
+  - pandas
+  - plotly
+  - google-api-python-client
+  - seaborn
+prefix: C:\Users\marus\miniconda3\envs\trends
