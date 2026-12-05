@@ -162,7 +162,7 @@ white sneakers,staples,2011,white trainers|white sneaker,fit-2010s: stan smith 2
 little black dress,staples,2004,lbd|black dress,"control group; flag 'black dress' too generic as variant, check curve"
 blazer,staples,2004,blazers|womens blazer,"control group; flag 'blazer' also a chevy car, prefer 'womens blazer' if noisy"
 ankle boots,staples,2004,ankle boot|booties,control group; candidate anchor; fall seasonality
-maxi dress,staples,2006,maxi dresses,control group; candidate anchor; strong summer seasonality
+maxi dress,staples,2006,maxi dresses,control group; strong summer seasonality
 denim jacket,staples,2004,jean jacket|jean jackets,control group (google 20-yrs how to style); candidate anchor
 leather jacket,staples,2004,leather jackets,control group
 white button down shirt,staples,2004,white button up shirt|white shirt women,control group (google-yis-2022 how to style)

@@ -1,17 +1,20 @@
 name: trends
 channels:
-  - defaults
+  - conda-forge
 dependencies:
   - python=3.12
   - jupyter
+  - ipykernel
   - numpy
+  - pandas
   - matplotlib
-  - tslearn
+  - seaborn
+  - plotly
   - scikit-learn
   - statsmodels
+  - tslearn
   - streamlit
-  - pandas
-  - plotly
   - google-api-python-client
-  - seaborn
-prefix: C:\Users\marus\miniconda3\envs\trends
+  - pyarrow
+  - python-dotenv
+  - libblas=*=*openblas
