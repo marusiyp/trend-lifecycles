@@ -1,0 +1,220 @@
+batch_id,term,category
+M01,athleisure,aesthetics
+M01,balletcore,aesthetics
+M01,barbiecore,aesthetics
+M01,blokecore,aesthetics
+M02,boho chic,aesthetics
+M02,brat summer,aesthetics
+M02,capsule wardrobe,aesthetics
+M02,clean girl aesthetic,aesthetics
+M03,coastal cowgirl,aesthetics
+M03,coastal grandmother,aesthetics
+M03,coquette aesthetic,aesthetics
+M03,cottagecore,aesthetics
+M04,dark academia,aesthetics
+M04,dopamine dressing,aesthetics
+M04,downtown girl aesthetic,aesthetics
+M04,e girl aesthetic,aesthetics
+M05,eclectic grandpa,aesthetics
+M05,fairycore,aesthetics
+M05,festival fashion,aesthetics
+M05,goblincore,aesthetics
+M06,gorpcore,aesthetics
+M06,hipster fashion,aesthetics
+M06,indie sleaze,aesthetics
+M06,medievalcore,aesthetics
+M07,mermaidcore,aesthetics
+M07,mob wife aesthetic,aesthetics
+M07,normcore,aesthetics
+M07,office siren,aesthetics
+M08,old money aesthetic,aesthetics
+M08,pastel goth,aesthetics
+M08,quiet luxury,aesthetics
+M08,regencycore,aesthetics
+M09,scandi style,aesthetics
+M09,scene fashion,aesthetics
+M09,soft grunge,aesthetics
+M09,tenniscore,aesthetics
+M10,tomato girl summer,aesthetics
+M10,vsco girl,aesthetics
+M10,y2k fashion,aesthetics
+M10,baggy jeans,bottoms
+M11,balloon jeans,bottoms
+M11,barrel jeans,bottoms
+M11,bermuda shorts,bottoms
+M11,biker shorts,bottoms
+M12,bootcut jeans,bottoms
+M12,boyfriend jeans,bottoms
+M12,bubble skirt,bottoms
+M12,capri pants,bottoms
+M13,cargo pants,bottoms
+M13,cold shoulder top,bottoms
+M13,colored jeans,bottoms
+M13,corset top,bottoms
+M14,culottes,bottoms
+M14,denim maxi skirt,bottoms
+M14,flare jeans,bottoms
+M14,flare leggings,bottoms
+M15,harem pants,bottoms
+M15,high low skirt,bottoms
+M15,jeggings,bottoms
+M15,joggers,bottoms
+M16,lace midi skirt,bottoms
+M16,leather pants,bottoms
+M16,low rise jeans,bottoms
+M16,maxi skirt,bottoms
+M17,micro mini skirt,bottoms
+M17,micro shorts,bottoms
+M17,mom jeans,bottoms
+M17,palazzo pants,bottoms
+M18,paperbag waist pants,bottoms
+M18,parachute pants,bottoms
+M18,peplum top,bottoms
+M18,prairie dress,bottoms
+M19,skater skirt,bottoms
+M19,skinny jeans,bottoms
+M19,slip skirt,bottoms
+M19,stirrup pants,bottoms
+M20,straight leg jeans,bottoms
+M20,tennis skirt,bottoms
+M20,wide leg jeans,bottoms
+M20,brat green,colours
+M21,burgundy,colours
+M21,burnt orange,colours
+M21,butter yellow,colours
+M21,camel color,colours
+M22,cherry red,colours
+M22,chocolate brown,colours
+M22,cloud dancer,colours
+M22,cobalt blue,colours
+M23,color blocking,colours
+M23,digital lavender,colours
+M23,dusty rose,colours
+M23,emerald green,colours
+M24,hot pink,colours
+M24,jewel tones,colours
+M24,living coral,colours
+M24,marsala color,colours
+M25,millennial pink,colours
+M25,mint green,colours
+M25,mocha mousse,colours
+M25,mustard yellow,colours
+M26,neon green,colours
+M26,peach fuzz color,colours
+M26,pistachio green,colours
+M26,powder blue,colours
+M27,radiant orchid,colours
+M27,rose quartz color,colours
+M27,royal purple,colours
+M27,sage green,colours
+M28,tangerine tango,colours
+M28,very peri,colours
+M28,viva magenta,colours
+M28,argyle sweater,prints
+M29,aztec print,prints
+M29,camo print,prints
+M29,checkered print,prints
+M29,chevron print,prints
+M30,corduroy jacket,prints
+M30,cow print,prints
+M30,crochet top,prints
+M30,faux fur coat,prints
+M31,faux leather leggings,prints
+M31,fishnet tights,prints
+M31,fringe jacket,prints
+M31,galaxy print,prints
+M32,gingham dress,prints
+M32,houndstooth,prints
+M32,lace top,prints
+M32,leopard print,prints
+M33,linen pants,prints
+M33,mesh top,prints
+M33,paisley print,prints
+M33,pinstripe pants,prints
+M34,polka dot dress,prints
+M34,puff sleeve dress,prints
+M34,satin slip dress,prints
+M34,scarf top,prints
+M35,sequin dress,prints
+M35,shearling jacket,prints
+M35,sheer dress,prints
+M35,snake print,prints
+M36,teddy coat,prints
+M36,tie dye,prints
+M36,tweed jacket,prints
+M36,velvet dress,prints
+M37,zebra print,prints
+M37,adidas samba,shoes
+M37,ballerina sneakers,shoes
+M37,ballet flats,shoes
+M38,boat shoes,shoes
+M38,chunky loafers,shoes
+M38,chunky sneakers,shoes
+M38,clear heels,shoes
+M39,combat boots,shoes
+M39,cowboy boots,shoes
+M39,creeper shoes,shoes
+M39,crocs shoes,shoes
+M40,derby shoes,shoes
+M40,doc martens,shoes
+M40,espadrilles,shoes
+M40,fisherman sandals,shoes
+M41,gladiator sandals,shoes
+M41,heelys,shoes
+M41,jelly sandals,shoes
+M41,kitten heels,shoes
+M42,knee high boots,shoes
+M42,mary jane shoes,shoes
+M42,mesh flats,shoes
+M42,moon boots,shoes
+M43,mule shoes,shoes
+M43,peep toe heels,shoes
+M43,platform boots,shoes
+M43,platform sneakers,shoes
+M44,slingback heels,shoes
+M44,slouchy boots,shoes
+M44,sock boots,shoes
+M44,square toe boots,shoes
+M45,tabi shoes,shoes
+M45,thigh high boots,shoes
+M45,ugg boots,shoes
+M45,ugg ultra mini,shoes
+M46,wedge sneakers,shoes
+M46,a line skirt,staples
+M46,ankle boots,staples
+M46,aviator sunglasses,staples
+M47,black jeans,staples
+M47,black pumps,staples
+M47,blazer,staples
+M47,bomber jacket,staples
+M48,breton stripe shirt,staples
+M48,camel coat,staples
+M48,cardigan sweater,staples
+M48,cashmere sweater,staples
+M49,chelsea boots,staples
+M49,chinos,staples
+M49,denim jacket,staples
+M49,denim shorts,staples
+M50,leather jacket,staples
+M50,little black dress,staples
+M50,loafers,staples
+M50,maxi dress,staples
+M51,midi dress,staples
+M51,oxford shoes,staples
+M51,parka,staples
+M51,peacoat,staples
+M52,pencil skirt,staples
+M52,polo shirt,staples
+M52,puffer jacket,staples
+M52,riding boots,staples
+M53,shirt dress,staples
+M53,sweater dress,staples
+M53,tote bag,staples
+M53,turtleneck sweater,staples
+M54,white button down shirt,staples
+M54,white sneakers,staples
+M54,white t shirt,staples
+M54,wrap dress,staples
+M55,leather jacket,staples
+M55,black jeans,staples
+M55,wrap dress,staples

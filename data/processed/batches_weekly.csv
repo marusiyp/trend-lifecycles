@@ -1,0 +1,93 @@
+batch_id,term,category
+W01,balletcore,aesthetics
+W01,barbiecore,aesthetics
+W01,blokecore,aesthetics
+W01,brat summer,aesthetics
+W02,clean girl aesthetic,aesthetics
+W02,coastal cowgirl,aesthetics
+W02,coastal grandmother,aesthetics
+W02,coquette aesthetic,aesthetics
+W03,cottagecore,aesthetics
+W03,dark academia,aesthetics
+W03,dopamine dressing,aesthetics
+W03,downtown girl aesthetic,aesthetics
+W04,eclectic grandpa,aesthetics
+W04,fairycore,aesthetics
+W04,goblincore,aesthetics
+W04,indie sleaze,aesthetics
+W05,medievalcore,aesthetics
+W05,mermaidcore,aesthetics
+W05,mob wife aesthetic,aesthetics
+W05,office siren,aesthetics
+W06,old money aesthetic,aesthetics
+W06,quiet luxury,aesthetics
+W06,regencycore,aesthetics
+W06,tenniscore,aesthetics
+W07,tomato girl summer,aesthetics
+W07,y2k fashion,aesthetics
+W07,baggy jeans,bottoms
+W07,balloon jeans,bottoms
+W08,barrel jeans,bottoms
+W08,bermuda shorts,bottoms
+W08,bootcut jeans,bottoms
+W08,bubble skirt,bottoms
+W09,capri pants,bottoms
+W09,cargo pants,bottoms
+W09,corset top,bottoms
+W09,denim maxi skirt,bottoms
+W10,flare jeans,bottoms
+W10,flare leggings,bottoms
+W10,lace midi skirt,bottoms
+W10,low rise jeans,bottoms
+W11,micro mini skirt,bottoms
+W11,micro shorts,bottoms
+W11,parachute pants,bottoms
+W11,slip skirt,bottoms
+W12,stirrup pants,bottoms
+W12,tennis skirt,bottoms
+W12,brat green,colours
+W12,butter yellow,colours
+W13,cherry red,colours
+W13,chocolate brown,colours
+W13,cloud dancer,colours
+W13,digital lavender,colours
+W14,hot pink,colours
+W14,jewel tones,colours
+W14,mocha mousse,colours
+W14,peach fuzz color,colours
+W15,pistachio green,colours
+W15,powder blue,colours
+W15,royal purple,colours
+W15,sage green,colours
+W16,very peri,colours
+W16,viva magenta,colours
+W16,argyle sweater,prints
+W16,checkered print,prints
+W17,cow print,prints
+W17,crochet top,prints
+W17,lace top,prints
+W17,linen pants,prints
+W18,mesh top,prints
+W18,pinstripe pants,prints
+W18,polka dot dress,prints
+W18,scarf top,prints
+W19,sheer dress,prints
+W19,tie dye,prints
+W19,tweed jacket,prints
+W19,adidas samba,shoes
+W20,ballerina sneakers,shoes
+W20,chunky loafers,shoes
+W20,derby shoes,shoes
+W20,knee high boots,shoes
+W21,mary jane shoes,shoes
+W21,mesh flats,shoes
+W21,moon boots,shoes
+W21,platform boots,shoes
+W22,slingback heels,shoes
+W22,slouchy boots,shoes
+W22,square toe boots,shoes
+W22,tabi shoes,shoes
+W23,ugg ultra mini,shoes
+W23,cargo pants,bottoms
+W23,baggy jeans,bottoms
+W23,knee high boots,shoes
