@@ -9,13 +9,21 @@ How fashion trends rise and fall: clustering 20 years of Google Trends curves an
 3. **Early warning.** Can a model spot a trend's lifecycle type from its first months of data?
 4. **Live predictions.** Apply the model to current trends and publish its predictions.
 
+## Progress
+| Section | Status | Report |
+|---|---|---|
+| 1. Term list | done | `notebooks/01_term_list.ipynb` |
+| 2. Google Trends data collection | done | [reports/section2_report.md](reports/section2_report.md) |
+| 3. Cleaning and rescaling | next | |
+
 ## Repository layout
 ```
 trend-lifecycles/
 ├── terms.csv            # list of fashion terms with category, first year and notes
 ├── environment.yml      # conda environment
 ├── notebooks/           # analysis notebooks, numbered by section
-├── src/                 # reusable Python code
+├── src/                 # reusable Python code (trends_io.py: loads the Trends files)
+├── reports/             # a short report for each finished section
 ├── data/
 │   ├── raw/trends/      # Google Trends downloads (monthly and weekly)
 │   └── processed/       # cleaned data ready for analysis
